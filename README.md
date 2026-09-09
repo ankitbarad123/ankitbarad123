@@ -2,7 +2,7 @@
 <h3 align="center">Electrical Controls & Automation Engineer · San Jose, CA</h3>
 
 <p align="center">
-Building industrial motion control systems, real-time EtherCAT masters, and integration tooling. Currently at <a href="https://www.applied-motion.com">Applied Motion Products</a>.
+Building robotics solutions, industrial motion control systems, real-time system applications, and integration for automation products Currently at <a href="https://www.applied-motion.com">Applied Motion Products</a>.
 </p>
 
 ---
@@ -31,13 +31,12 @@ Built on [SOEM 2.x](https://github.com/OpenEtherCATsociety/SOEM) with a PREEMPT_
   <img alt="CODESYS" src="https://img.shields.io/badge/-CODESYS-EA1B22?style=for-the-badge&logoColor=white" />
   <img alt="Linux PREEMPT_RT" src="https://img.shields.io/badge/-Linux%20%2F%20PREEMPT__RT-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img alt="LabVIEW" src="https://img.shields.io/badge/-LabVIEW-FFDF00?style=for-the-badge&logoColor=black" />
-  <img alt=".NET" src="https://img.shields.io/badge/-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
 
 - **Real-time & fieldbus:** EtherCAT (SOEM 2.x, CiA 402), Modbus TCP/RTU, RS-232/485, EtherNet/IP, eSCL
 - **PLC platforms:** CODESYS, Rockwell (Studio 5000), Siemens (TIA Portal)
 - **Motion:** cyclic synchronous modes, profile modes, homing, distributed clocks, PID tuning
-- **Languages:** C, Python, IEC 61131-3 (ST, LD, FBD), C#, LabVIEW G
+- **Languages:** C, Python, IEC 61131-3 (ST, LD, FBD), C++, LabVIEW
 - **Tooling:** AI tools for workflow automation, LLM integrations
 
 ---
