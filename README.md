@@ -26,7 +26,7 @@ Built on [SOEM 2.x](https://github.com/OpenEtherCATsociety/SOEM) with a PREEMPT_
 ## 🛠 Tech stack
 
 <p>
-  <img alt="C++" src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img alt="C++" src="https://img.shields.io/badge/-C++-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
   <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img alt="CODESYS" src="https://img.shields.io/badge/-CODESYS-EA1B22?style=for-the-badge&logoColor=white" />
   <img alt="Linux PREEMPT_RT" src="https://img.shields.io/badge/-Linux%20%2F%20PREEMPT__RT-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
