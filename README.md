@@ -34,7 +34,7 @@ Built on [SOEM 2.x](https://github.com/OpenEtherCATsociety/SOEM) with a PREEMPT_
 </p>
 
 - **Real-time & fieldbus:** EtherCAT (SOEM 2.x, CiA 402), Modbus TCP/RTU, RS-232/485, EtherNet/IP, eSCL
-- **PLC platforms:** CODESYS, Rockwell (Studio 5000), Siemens (TIA Portal)
+- **PLC platforms:** BECKHOFF, CODESYS, Rockwell (Studio 5000), Siemens (TIA Portal)
 - **Motion:** cyclic synchronous modes, profile modes, homing, distributed clocks, PID tuning
 - **Languages:** C, Python, IEC 61131-3 (ST, LD, FBD), C++, LabVIEW
 - **Tooling:** AI tools for workflow automation, LLM integrations
